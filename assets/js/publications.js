@@ -124,6 +124,6 @@
     })
     .catch(() => {
       root.innerHTML = `<p>Could not load the publication list. Please see the
-        <a href="https://scixplorer.org/search?p=1&q=author:%22Abdurro%27uf%22&sort=entry_date+desc&sort=date+desc&d=general" target="_blank" rel="noopener">full list on SciX</a>.</p>`;
+        <a href="https://scixplorer.org/search?ads_compat=1&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=%28database%3A%22astronomy%22+OR+database%3A%22physics%22%29&p=1&q=docs%28library%2FQPgsSFlxSqCNt4Mppy4B7g%29&sort=date+desc&d=astrophysics" target="_blank" rel="noopener">full list on SciX</a>.</p>`;
     });
 })();

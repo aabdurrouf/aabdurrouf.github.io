@@ -1,16 +1,16 @@
 {
- "updated": "November 2026",
+ "updated": "December 2026",
  "stats": {
-  "total": 85,
+  "total": 86,
   "published": 60,
   "in_press": 1,
-  "submitted": 24,
-  "citations": ">5600",
+  "submitted": 25,
+  "citations": ">5700",
   "h_index": 30
  },
  "links": {
-  "ads_all": "https://scixplorer.org/search?p=1&q=author:%22Abdurro%27uf%22&sort=entry_date+desc&sort=date+desc&d=general",
-  "ads_first_second": "https://scixplorer.org/public-libraries/QpjqT22WTLWoAr74NS9Rjw"
+  "ads_all": "https://scixplorer.org/search?ads_compat=1&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=%28database%3A%22astronomy%22+OR+database%3A%22physics%22%29&p=1&q=docs%28library%2FQPgsSFlxSqCNt4Mppy4B7g%29&sort=date+desc&d=astrophysics",
+  "ads_first_second": "https://scixplorer.org/search?ads_compat=1&d=astrophysics&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=(database%3A%22astronomy%22+OR+database%3A%22physics%22)&p=1&q=docs(library%2FQpjqT22WTLWoAr74NS9Rjw)&sort=date+desc"
  },
  "papers": [
   {
@@ -275,6 +275,15 @@
    "venue": "ApJ, 908, 163",
    "status": "published",
    "ads": "https://scixplorer.org/abs/2021ApJ...908..163M/abstract"
+  },
+  {
+   "category": "other",
+   "year": "2026",
+   "title": "VENUS: An Intrinsically Ultra-faint, Strongly Lensed Galaxy Candidate at z~15",
+   "authors": "Vasily Kokorev, Seiji Fujimoto, Minami Nakane, John Chisholm, Steven L. Finkelstein, Joseph F. V. Allingham, Masamune Oguri, Michael Boylan-Kolchin, Connor A. Painter, Lukas J. Furtak, Eros Vanzella, Jose M. Diego, Miriam Golubchik, Adi Zitrin, Richard Pan, Abdurro’uf, Angela Adamo, Hollis B. Akins, Hakim Atek, Maruša Bradač, Larry D. Bradley, Gabriel Brammer, Dan Coe, Christopher J. Conselice, Pratika Dayal, Miroslava Dessauges-Zavadsky, Daniel J. Eisenstein, Andreas L. Faisst, Qinyue Fei, Nimish P. Hathi, Tiger Yu-Yang Hsiao, Kohei Inayoshi, Christian Kragh Jespersen, Jon Judež, Claudia D. P. Lagos, Paulo A. A. Lopes, Ray A. Lucas, Vladan Markov, Nicholas S. Martis, Jorryt Matthee, Matteo Messa, Julian B. Muñoz, Rohan P. Naidu, Masami Ouchi, Casey Papovich, Massimo Ricotti, Pierluigi Rinaldi, Daniel Schaerer, Anthony J. Taylor, Francesco Valentino, Hayley Williams, Chris Willott, Rogier A. Windhorst, Anita Zanella",
+   "venue": "submitted to ApJL",
+   "status": "submitted",
+   "ads": "https://scixplorer.org/abs/2026arXiv261202562K/abstract"
   },
   {
    "category": "other",
@@ -818,6 +827,15 @@
   },
   {
    "category": "nonref",
+   "year": "2026",
+   "title": "Stellar Mass Assembly History of Massive Quiescent Galaxies since z~4: Insights from Spatially Resolved SED Fitting",
+   "authors": "Novan Saputra Haryana, Masayuki Akiyama, Abdurro’uf, Hesti Retno Tri Wulandari, Juan Pablo Alfonzo, Kianhong Lee, Naoki Matsumoto, Ryo Albert Sutanto, Muhammad Nur Ihsan Effendi, Itsna Khoirul Fitriana, Ibnu Nurul Huda, Anton Timur Jaelani, Sultan Hadi Kusuma, Lucky Puspitarini, Dian P. Triani",
+   "venue": "IAU Symposium 396, Cambridge University Press, pp. 37–41",
+   "status": "published",
+   "ads": null
+  },
+  {
+   "category": "nonref",
    "year": "2024",
    "title": "Spatially Resolved Stellar Populations of z = 3–6 Lyα-emitting Galaxies with CEERS JWST NIRCam Imaging",
    "authors": "Turaba Rahman, Intae Jung, Abdurro’uf, Henry C. Ferguson, Fabio Pacucci, Nimish P. Hathi, and Anton M. Koekemoer",
@@ -842,6 +860,15 @@
    "venue": "Challenges in Panchromatic Modelling with Next Generation Facilities. Proceedings of the International Astronomical Union, 341, 55",
    "status": "published",
    "ads": "https://scixplorer.org/abs/2020IAUS..341...55A/abstract"
+  },
+  {
+   "category": "prep",
+   "year": null,
+   "title": "GalSyn II. Radiative-Transfer-Calibrated Dust Attenuation at a Fraction of the Cost, and New Dust Emission and AGN Modules for Synthetic Galaxy Observations",
+   "authors": "Abdurro’uf, et al.",
+   "venue": "in prep.",
+   "status": "in prep",
+   "ads": null
   },
   {
    "category": "prep",
