@@ -1,10 +1,10 @@
 {
  "updated": "December 2026",
  "stats": {
-  "total": 86,
+  "total": 87,
   "published": 60,
   "in_press": 1,
-  "submitted": 25,
+  "submitted": 26,
   "citations": ">5700",
   "h_index": 30
  },
@@ -293,6 +293,15 @@
    "venue": "submitted to ApJS",
    "status": "submitted",
    "ads": "https://scixplorer.org/abs/2026arXiv261133142A/abstract"
+  },
+  {
+   "category": "other",
+   "year": "2026",
+   "title": "Euclid Data Release 1 (DR1): The flattening of dark matter haloes from galaxy-galaxy weak lensing",
+   "authors": "Euclid Collaboration: B. Csizi, E. Silvestre-Rosello, L. Linke, S. Grandis, …, Abdurro’uf, et al.",
+   "venue": "submitted to A&A",
+   "status": "submitted",
+   "ads": "https://scixplorer.org/abs/2026arXiv261206413E/abstract"
   },
   {
    "category": "other",
