@@ -153,11 +153,11 @@
   {
    "category": "sig",
    "year": "2026",
-   "title": "The Evolving Origin of Star-forming Clumps at 2 < z < 9: Merger- to Instability-Dominated Transition Revealed in JWST NIRCam Legacy Fields",
+   "title": "The Evolving Origin of Star-forming Clumps at 2 < z < 9: Observational Constraints on Mergers and VDI with JWST/NIRCam Legacy Fields",
    "authors": "Ryo Albert Sutanto, Itsna Khoirul Fitriana, Lucky Puspitarini, Abdurro’uf, Irham Taufik Andika, Muhammad Nur Ihsan Effendi, Novan Saputra Haryana, Ibnu Nurul Huda, Anton Timur Jaelani, Sultan Hadi Kusuma, Dian P. Triani, Hesti Retno Tri Wulandari, Mochamad Ikbal Arifyanto, Hakim Luthfi Malasan, Endang Soegiartini, and Yayan Sugianto",
    "venue": "submitted to ApJ",
    "status": "submitted",
-   "ads": null
+   "ads": "https://scixplorer.org/abs/2026arXiv261226185S/abstract"
   },
   {
    "category": "sig",
@@ -850,7 +850,7 @@
    "authors": "Novan Saputra Haryana, Masayuki Akiyama, Abdurro’uf, Hesti Retno Tri Wulandari, Juan Pablo Alfonzo, Kianhong Lee, Naoki Matsumoto, Ryo Albert Sutanto, Muhammad Nur Ihsan Effendi, Itsna Khoirul Fitriana, Ibnu Nurul Huda, Anton Timur Jaelani, Sultan Hadi Kusuma, Lucky Puspitarini, Dian P. Triani",
    "venue": "IAU Symposium 396, Cambridge University Press, pp. 37–41",
    "status": "published",
-   "ads": null
+   "ads": "https://scixplorer.org/abs/2026IAUS..396...37H/abstract"
   },
   {
    "category": "nonref",
@@ -909,7 +909,16 @@
   {
    "category": "prep",
    "year": null,
-   "title": "Euclid: Tracing galaxy accretion and quenching through spatially-resolved colour, mass, and SFR maps of ~6200 local galaxies",
+   "title": "Euclid Data Release 1 (DR1): Spatially resolved properties of ≈6200 local galaxies. I. Pipeline, catalogue, and colour gradients from 10⁸ to 10¹² M⊙",
+   "authors": "C. Tortora, Abdurro’uf, et al.",
+   "venue": "in prep.",
+   "status": "in prep",
+   "ads": null
+  },
+  {
+   "category": "prep",
+   "year": null,
+   "title": "Euclid Data Release 1 (DR1): Spatially resolved properties of ≈6200 local galaxies. II. Stellar mass assembly, resolved star formation, and quenching from 10⁸ to 10¹² M⊙",
    "authors": "C. Tortora, Abdurro’uf, et al.",
    "venue": "in prep.",
    "status": "in prep",
